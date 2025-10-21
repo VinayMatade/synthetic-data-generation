@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OpenDRIVE>
+    <header revMajor="1" revMinor="4" name="" version="1" date="2024-11-15T11:06:58" north="-1.7976931348623157e+308" south="1.7976931348623157e+308" east="-1.7976931348623157e+308" west="1.7976931348623157e+308" vendor="MathWorks">
+        <userData>
+            <vectorScene program="RoadRunner" version="R2024a Update 3 (1.8.3.17d4ea790b1)"/>
+        </userData>
+    </header>
+</OpenDRIVE>
